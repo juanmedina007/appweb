@@ -1,3 +1,4 @@
+  GNU nano 6.2                                    ud2/diari_G0.md                                             
 # Diari Pràctica G0 — Preparar la MV (Docker Engine + Compose)
 
 - **Alumne:** Juan Medina Sanchis
@@ -17,4 +18,5 @@
 ## 5. Pregunta: Què diferència `docker run` de `docker compose up`?
 
 ## 6. Estat final
+
 
